@@ -1,4 +1,4 @@
-# Nour: a mini interactive programming language
+#  a mini interactive programming language
 
 ## Run
     pip install -r requirements.txt
